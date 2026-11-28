@@ -46,5 +46,4 @@ Nuestro método: contrastamos evidencia empírica con lectura estructural para e
 * **04 / Seguridad y territorio:** Percepción del riesgo, datos delictivos y transformación del espacio público.
 
 ---
-
-*Archivo abierto de análisis e indicadores. Próximamente: informes periódicos y series de acceso público.*
+ 
