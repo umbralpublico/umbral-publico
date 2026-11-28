@@ -2,7 +2,7 @@
 
 **Datos, termodinámica social y análisis de época.**
 
-Medimos el desplazamiento entre el relato y la evidencia. Sin ruido. Y el análisis, es siempre tuyo.
+Medimos el desplazamiento entre el relato y la evidencia. Pero el análisis es siempre tuyo.
 
 ---
 
