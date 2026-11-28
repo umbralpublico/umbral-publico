@@ -25,3 +25,6 @@ Nuestro método: contrastamos evidencia empírica con lectura estructural para e
 
 ---
  
+---
+
+*Contacto y difusión: [X](https://x.com/umbralpublico) · [Instagram](https://instagram.com/umbralpublico)*
