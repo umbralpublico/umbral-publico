@@ -1,25 +1,3 @@
-<style>
-  body {
-    background-color: #ffffff !important;
-    color: #111111 !important;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif !important;
-  }
-  h1, h2, h3, p, li, blockquote, strong {
-    color: #111111 !important;
-  }
-  a {
-    color: #111111 !important;
-    text-decoration: underline !important;
-  }
-  blockquote {
-    border-left: 3px solid #111111 !important;
-    color: #222222 !important;
-  }
-  hr {
-    border-color: #111111 !important;
-  }
-</style>
-
 # UMBRAL PÚBLICO
 
 **Datos, termodinámica social y análisis de época.**
