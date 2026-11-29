@@ -21,7 +21,7 @@
 
 ---
 
-## Metodología: de la conversación a la medición
+## Metodología
 
 Nos interesa medir lo que opina la sociedad sin omitir **cómo conecta los hechos entre sí**. Por eso nuestras variables no nacen de intuiciones de escritorio: son la traducción estructurada de patrones observados en la conversación pública. Las imponen las personas, no los técnicos.
 
