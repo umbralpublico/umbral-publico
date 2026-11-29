@@ -1,4 +1,4 @@
-# UMBRAL PÚBLICO
+# Umbral Público
 
 **Datos, termodinámica social y análisis de época.**
 
@@ -8,7 +8,7 @@ Medimos el desplazamiento entre el relato y la evidencia. Pero el análisis es s
 
 ## Perfil
 
-> En física y en sociología, un **umbral** es el punto exacto en el que un sistema deja de acumular tensión y cambia de estado.
+> En física y en sociología, un **umbral** es el punto exacto en el que un sistema deja de acumular tensión y cambia de estado. Funciona como una referencia fijada para medir fenómenos sociales, como el umbral de pobreza, el umbral electoral o los límites en licitaciones.
 
 **Umbral Público** es un espacio independiente de inteligencia de datos y observación de la opinión pública. No hacemos periodismo de coyuntura ni repetimos comunicados: cruzamos variables macro, patrones de consumo, mutaciones laborales y clima social para detectar dónde se quiebra el consenso.
 
