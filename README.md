@@ -1,6 +1,6 @@
 # Umbral Público
 
-**Nos ocupamos de los datos y las dinámicas para que vos puedas decidir qué está en juego.**
+**Nosotros urgamos datos. Vos decidís qué está en juego.**
 
 ---
 
