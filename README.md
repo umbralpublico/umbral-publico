@@ -6,7 +6,7 @@
 
 ## Perfil
 
-> En física, un **umbral** es el punto exacto en el que un sistema deja de acumular tensión y cambia de estado. Para observar fenómenos humanos, el umbral funciona como una referencia fijada, como el umbral de pobreza. Es el punto donde algo cambia, y así ordena el escenario que miramos. 
+> En física, un umbral es el punto crítico a partir del cual un sistema cambia de estado o de régimen. En lo social, es el corte donde los cambios acumulados se vuelven visibles y ordenan la lectura del escenario: las líneas de pobreza funcionan como ese límite de referencia para medir la pobreza y ubicar dónde cambia la situación.
 
 **Umbral Público** es un espacio independiente de inteligencia de datos y observación de la opinión pública: cruzamos variables macro, encontramos patrones, observamos mutaciones y casos límite, y así detectamos dónde se quiebra el consenso.
 
