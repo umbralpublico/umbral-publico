@@ -44,7 +44,6 @@ blockquote {
   border-left: 3px solid #111111 !important;
 }
 
-/* Evita que barras o bloques del tema queden fijos encima al hacer scroll */
 header,
 nav,
 aside,
@@ -55,7 +54,6 @@ aside,
   float: none !important;
   z-index: auto !important;
 }
-
 
 body {
   line-height: 1.72;
