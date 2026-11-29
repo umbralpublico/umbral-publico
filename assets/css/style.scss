@@ -11,10 +11,10 @@ h1 a {
 body,
 .markdown-body {
   font-family: 'Poppins', sans-serif !important;
-  line-height: 1.75 !important;
+  line-height: 1.72 !important;
   color: #111111 !important;
   background-color: #ffffff !important;
-  max-width: 780px !important;
+  max-width: 960px !important;
   margin-left: auto !important;
   margin-right: auto !important;
   padding-left: 2rem !important;
@@ -29,34 +29,44 @@ h1, h2, h3, h4,
 .markdown-body h4 {
   font-family: 'Bebas Neue', sans-serif !important;
   letter-spacing: 0.04em !important;
+  text-align: left !important;
 }
 
 p,
 .markdown-body p {
   font-family: 'Poppins', sans-serif !important;
-  margin-bottom: 1.3rem !important;
+  text-align: justify !important;
+  margin-bottom: 1.25rem !important;
 }
 
 li,
 .markdown-body li {
   font-family: 'Poppins', sans-serif !important;
-  margin-bottom: 0.9rem !important;
+  text-align: left !important;
+  margin-bottom: 0.85rem !important;
 }
 
 h2,
 .markdown-body h2 {
-  margin-top: 2.9rem !important;
-  margin-bottom: 1.15rem !important;
+  margin-top: 2.8rem !important;
+  margin-bottom: 1.1rem !important;
 }
 
 blockquote,
 .markdown-body blockquote {
   font-family: 'Poppins', sans-serif !important;
-  margin: 1.75rem 0 !important;
-  padding-left: 1rem !important;
+  text-align: justify !important;
+  margin: 1.7rem 0 !important;
+  padding: 0.2rem 0 0.2rem 1.15rem !important;
+  border-left: 3px solid #111111 !important;
+}
+
+blockquote p,
+.markdown-body blockquote p {
+  margin-bottom: 0 !important;
 }
 
 hr,
 .markdown-body hr {
-  margin: 2.5rem 0 !important;
+  margin: 2.4rem 0 !important;
 }
