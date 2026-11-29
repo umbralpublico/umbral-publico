@@ -33,16 +33,21 @@ h1, h2, h3, h4,
 }
 
 p,
-.markdown-body p {
+.markdown-body p,
+.markdown-body div > p {
   font-family: 'Poppins', sans-serif !important;
   text-align: justify !important;
+  text-justify: inter-word !important;
   margin-bottom: 1.25rem !important;
 }
 
 li,
-.markdown-body li {
+.markdown-body li,
+.markdown-body ul li,
+.markdown-body ol li {
   font-family: 'Poppins', sans-serif !important;
-  text-align: left !important;
+  text-align: justify !important;
+  text-justify: inter-word !important;
   margin-bottom: 0.85rem !important;
 }
 
@@ -63,6 +68,7 @@ blockquote,
 
 blockquote p,
 .markdown-body blockquote p {
+  text-align: justify !important;
   margin-bottom: 0 !important;
 }
 
