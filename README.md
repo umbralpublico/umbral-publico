@@ -15,7 +15,7 @@
 ## Ejes de observación
 
 * **01 / Poder y consenso:** Medición de humor sociopolítico y la legitimidad institucional.
-* **02 / Termodinámica económica:** Datos de comportamiento cotidiano frente a las variables macro.
+* **02 / Dinámica económica:** Comportamiento cotidiano frente a las variables macro.
 * **03 / Trabajo y tecnología:** Impacto de la IA en las nuevas dinámicas en la vida urbana.
 * **04 / Seguridad y territorio:** Percepción del riesgo y transformación del espacio público.
 
