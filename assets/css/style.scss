@@ -1,87 +1,39 @@
 ---
 ---
 
-@import "{{ site.theme }}";
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap');
-
-body {
-  background-color: #ffffff;
-  color: #111111;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-  font-weight: 400;
-}
-
-h1, h2, h3 {
-  font-family: 'Bebas Neue', sans-serif !important;
-  color: #111111 !important;
-  letter-spacing: 0.04em;
-  line-height: 1.05;
-}
-
-h1 {
-  font-size: 3.4rem !important;
-}
-
-h2 {
-  font-size: 2.1rem !important;
-}
-
-strong {
-  color: #111111 !important;
-  font-weight: 700 !important;
-}
-
-p, li, blockquote {
-  color: #111111 !important;
-}
-
-a, a:visited, a:hover {
-  color: #111111 !important;
-  text-decoration: underline;
-}
-
-blockquote {
-  border-left: 3px solid #111111 !important;
-}
-
-header,
-nav,
-aside,
-.sidebar,
-.sticky,
-.fixed {
-  position: static !important;
-  float: none !important;
-  z-index: auto !important;
-}
-
-body {
-  line-height: 1.72;
-}
-
-p, li {
-  margin-bottom: 1.2rem;
-}
-
-li {
-  margin-bottom: 0.85rem;
-}
-
-h2 {
-  margin-top: 2.8rem;
-  margin-bottom: 1.1rem;
-}
-
-blockquote {
-  margin: 1.6rem 0;
-  padding-left: 1rem;
-}
-
-hr {
-  margin: 2.4rem 0;
-}
-
 h1:first-of-type,
 h1 a {
   display: none !important;
+}
+
+body,
+.markdown-body {
+  line-height: 1.75 !important;
+}
+
+p,
+.markdown-body p {
+  margin-bottom: 1.3rem !important;
+}
+
+li,
+.markdown-body li {
+  margin-bottom: 0.9rem !important;
+}
+
+h2,
+.markdown-body h2 {
+  margin-top: 2.9rem !important;
+  margin-bottom: 1.15rem !important;
+}
+
+blockquote,
+.markdown-body blockquote {
+  margin: 1.75rem 0 !important;
+  padding-left: 1rem !important;
+}
+
+hr,
+.markdown-body hr {
+  margin: 2.5rem 0 !important;
 }
